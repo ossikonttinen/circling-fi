@@ -259,6 +259,7 @@ Kansainvälisiä yhteisöjä, kouluja ja lähteitä, joista voit lukea lisää c
 - [Circling Guide](https://circlingguide.com) – englanninkielinen opas circlingiin. Perustaja Marc ”Marco” Beneteau
 - [Circling Canada](https://circlingcanada.com/) – kanadalainen circling- ja authentic relating -koulu: verkkokurssi, viikonloppuimmersioita ja ohjaajakoulutus
 - [The Connection Institute](https://theconnectioninstitute.net/) – verkkokoulu ja -yhteisö: circling-harjoituksia, fasilitaattorikoulutusta ja päivittäisiä live-tunteja
+- [Circle Now Collective](https://circlenow.co/) – kansainvälinen verkkoyhteisö: ohjattuja circling-piirejä Zoomissa (mm. Flow, Surrendered Leadership ja perusteet), jäsenyys tai kertamaksu sekä yksilöohjausta
 - [Transformational Connection](https://www.transformationalconnection.com/) – eurooppalainen circling-koulu, jonka Sean Wilkinson ja John Thompson perustivat vuonna 2012. Se toimi aiemmin nimellä Circling Europe.
 - [Autenttiset ry](https://www.autenttiset.fi) – suomalainen Authentic Relating -yhteisö: työpajoja ja tapahtumia Helsingissä ja Tampereella
 - [Authentic Revolution](https://www.authrev.org) – verkkokursseja, ryhmänohjauskoulutusta sekä Authentic Relating -pelejä ja käsikirjoja
